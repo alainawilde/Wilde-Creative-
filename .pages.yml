@@ -2,6 +2,68 @@ media:
   input: public/uploads
   output: /uploads
 content:
+  - name: homepage
+    label: Homepage
+    type: file
+    path: content/homepage.json
+    fields:
+      - name: heroEyebrow
+        label: Small text above headline
+        type: string
+      - name: heroLine1
+        label: Headline line 1
+        type: string
+      - name: heroLine2
+        label: Headline line 2
+        type: string
+      - name: heroEmphasis
+        label: Headline emphasis
+        type: string
+      - name: heroDescription
+        label: Introduction below headline
+        type: text
+      - name: heroImage
+        label: Main homepage photo
+        type: image
+      - name: aboutEyebrow
+        label: Small text above About section
+        type: string
+      - name: aboutTitle
+        label: About section heading
+        type: string
+      - name: aboutParagraph1
+        label: About paragraph one
+        type: text
+      - name: aboutParagraph2
+        label: About paragraph two
+        type: text
+      - name: aboutImage
+        label: About section photo
+        type: image
+      - name: quote
+        label: Personal quote
+        type: text
+      - name: topicsHeading
+        label: Topics section heading
+        type: string
+      - name: topicsDescription
+        label: Topics description
+        type: text
+      - name: diyImage
+        label: DIY and Home photo
+        type: image
+      - name: motherhoodImage
+        label: Motherhood photo
+        type: image
+      - name: storiesImage
+        label: Stories photo
+        type: image
+      - name: closingTitle
+        label: Closing headline
+        type: string
+      - name: closingDescription
+        label: Closing description
+        type: text
   - name: posts
     label: Blog posts
     type: collection

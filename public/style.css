@@ -7,3 +7,13 @@
 .faq-hero{max-width:1050px;margin:0 auto;padding:105px 7% 100px;text-align:center}.faq-hero h1{font:400 clamp(48px,6vw,82px)/1.17 var(--serif);letter-spacing:-.055em;margin:24px 0}.faq-hero h1 em,.faq-heading h2 em,.faq-cta h2 em{color:var(--accent);font-weight:400}.faq-hero>p:last-child{max-width:600px;margin:0 auto;color:var(--muted);font-size:16px}
 .faq-section{background:var(--sage);padding:90px 6% 120px}.faq-heading{text-align:center;max-width:780px;margin:0 auto 65px}.faq-heading h2{margin:14px 0}.faq-heading>p:last-child{color:var(--muted)}.faq-list{max-width:980px;margin:0 auto}.faq-item{border-bottom:1px solid #b9c4b7}.faq-item:first-child{border-top:1px solid #b9c4b7}.faq-item summary{display:flex;gap:24px;align-items:center;padding:25px 8px;cursor:pointer;list-style:none}.faq-item summary::-webkit-details-marker{display:none}.faq-number{font:12px var(--sans);color:var(--accent);min-width:30px}.faq-question{flex:1;font:400 clamp(19px,2.2vw,27px)/1.35 var(--serif)}.faq-symbol{width:22px;height:22px;flex-shrink:0;position:relative}.faq-symbol:before,.faq-symbol:after{content:"";position:absolute;background:var(--accent);left:3px;top:10px;width:16px;height:1.5px}.faq-symbol:after{transform:rotate(90deg);transition:transform .2s}.faq-item[open] .faq-symbol:after{transform:rotate(0)}.faq-answer{margin:0 55px 28px 62px;color:#4e6050;line-height:1.9}.faq-answer p{margin:0 0 15px}.faq-item summary:hover .faq-question{color:var(--accent)}.faq-item summary:focus-visible{outline:2px solid var(--accent);outline-offset:5px}.faq-cta{text-align:center;padding:100px 7% 115px}.faq-cta h2{font-size:clamp(36px,4.4vw,61px)}
 @media(max-width:700px){.faq-hero{padding:80px 7% 75px}.faq-section{padding:70px 7% 85px}.faq-heading{margin-bottom:38px}.faq-item summary{gap:12px;padding:21px 0}.faq-question{font-size:20px}.faq-number{min-width:24px}.faq-answer{margin:0 15px 24px 37px}.faq-cta{padding:75px 7% 85px}}
+
+/* Brand logo used on every page through the shared site layout */
+.logo-image{display:inline-flex;align-items:center;justify-content:center;flex-shrink:0;letter-spacing:normal;line-height:1}
+.logo-image img{display:block;width:172px;max-width:32vw;height:auto;object-fit:contain}
+.logo-image img[hidden],.logo-image .logo-fallback[hidden]{display:none!important}
+.logo-image .logo-fallback{font:600 26px/1.1 var(--serif);letter-spacing:-1.3px;white-space:nowrap}
+.logo-image .logo-fallback em{font-weight:400}
+footer .logo-image{background:#fff;border-radius:3px;padding:8px 15px}
+footer .logo-image .logo-fallback{color:#253629}
+@media(max-width:700px){.logo-image img{width:145px;max-width:40vw}.logo-image .logo-fallback{font-size:21px}}

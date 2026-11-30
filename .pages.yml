@@ -2,6 +2,26 @@ media:
   input: public/uploads
   output: /uploads
 content:
+  - name: faqs
+    label: Frequently Asked Questions
+    type: collection
+    path: content/faqs
+    filename: '{primary}.md'
+    view:
+      fields: [title, order]
+      default: { sort: order, order: asc }
+    fields:
+      - name: title
+        label: Question
+        type: string
+        required: true
+      - name: order
+        label: Display order
+        type: number
+        required: true
+      - name: body
+        label: Answer
+        type: rich-text
   - name: homepage
     label: Homepage
     type: file

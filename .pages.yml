@@ -1,0 +1,44 @@
+media:
+  input: public/uploads
+  output: /uploads
+content:
+  - name: posts
+    label: Blog posts
+    type: collection
+    path: content/posts
+    filename: '{primary}.md'
+    view:
+      fields: [title, date, category, published]
+      default: { sort: date, order: desc }
+    fields:
+      - name: title
+        label: Post title
+        type: string
+        required: true
+      - name: date
+        label: Date
+        type: date
+        required: true
+      - name: category
+        label: Category
+        type: select
+        options:
+          values:
+            - 'DIY & Home'
+            - Motherhood
+            - Lifestyle
+            - Creativity
+            - Personal Stories
+      - name: excerpt
+        label: Short summary
+        type: text
+      - name: cover
+        label: Cover photo
+        type: image
+      - name: published
+        label: Published
+        type: boolean
+        default: true
+      - name: body
+        label: Post content
+        type: rich-text

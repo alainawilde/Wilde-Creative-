@@ -17,3 +17,10 @@
 footer .logo-image{background:#fff;border-radius:3px;padding:8px 15px}
 footer .logo-image .logo-fallback{color:#253629}
 @media(max-width:700px){.logo-image img{width:145px;max-width:40vw}.logo-image .logo-fallback{font-size:21px}}
+
+/* Full-width Wilde Creative illustrated homepage banner; image itself includes the text */
+.hero-banner{width:100%;max-width:1600px;margin:0 auto;background:var(--paper)}
+.hero-banner>a{display:block;width:100%;line-height:0}
+.hero-banner img{width:100%;height:auto;max-height:none;object-fit:contain;display:block}
+.hero-banner>a:focus-visible{outline:3px solid var(--accent);outline-offset:-4px}
+@media(max-width:700px){.hero-banner{overflow:hidden}.hero-banner img{width:100%;height:auto}}

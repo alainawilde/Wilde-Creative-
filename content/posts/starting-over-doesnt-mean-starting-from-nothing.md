@@ -12,6 +12,8 @@ published: true
 
 There's something a little intimidating about walking into a college classroom when you're old enough to be the mom of some of the students sitting next to you.
 
+That first day back, I felt the difference between the student I used to be and the person I am now. I couldn't help noticing how much younger some of the other students were. I wondered whether I'd still know how to do this and how I was supposed to fit school into a life that was already full. I was excited to be there, but I was also a little nervous about being the one starting something new again.
+
 When I decided to go back to school after more than ten years, I knew it wouldn't be easy. What I didn't fully realize was how different college would feel this time around. The last time I was in school, my life looked completely different. Now I'm a mom of six, managing a busy household, and trying to figure out what I want the next chapter of my life to look like. And somewhere in the middle of all that, I decided adding homework, deadlines, and group projects to my schedule was a good idea.
 
 ## Going Back to Something I Thought I'd Left Behind
@@ -33,6 +35,8 @@ I've learned that being organized helps, but it doesn't mean everything will go 
 Choosing to study digital marketing has been one of the most exciting parts of returning to school. I've always loved being creative, whether that's decorating our home, tackling DIY projects, or finding ways to turn an idea into something real.
 
 What I didn't realize was how much that creativity connects to marketing. I've enjoyed learning about branding, storytelling, and why people connect with certain messages. That's part of what inspired me to create Wilde Creative.
+
+I think the point when going back to school really started to feel worth it was when I saw how those things could come together. The branding and storytelling ideas I was learning weren't just concepts for an assignment anymore. They were things I could actually use to create Wilde Creative. After years of putting my own goals on hold, I was building something that combined what I loved with what I was learning. That made the homework and the late nights feel like they were leading somewhere.
 
 I wanted a place to share the things I'm passionate about without feeling like I had to fit into one category. Some days that might be a home project, and other days it might be something I've learned about motherhood, creativity, or life.
 

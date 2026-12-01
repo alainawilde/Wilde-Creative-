@@ -116,3 +116,8 @@ footer .foot-bottom{background:transparent}
 .topics .topic-grid>a:last-child img{object-fit:contain;background:#fdfcf8}
 @media(max-width:1000px){.topics .topic-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:700px){.topics .topic-grid{grid-template-columns:1fr}}
+
+/* Unified homepage topic artwork: no cut-off words or uneven image sizes. */
+.topics .topic-grid img,
+.topics .topic-grid>a:last-child img{display:block;width:100%;height:auto;aspect-ratio:1/1;object-fit:contain;object-position:center;background:#f4f0e8;margin-top:12px}
+.topics .topic-grid strong{font-size:clamp(19px,1.55vw,24px);line-height:1.3;white-space:normal}

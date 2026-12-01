@@ -185,6 +185,9 @@ content:
       - name: cover
         label: Cover photo
         type: image
+      - name: video
+        label: Video URL or /uploads/ path (MP4)
+        type: string
       - name: published
         label: Published
         type: boolean

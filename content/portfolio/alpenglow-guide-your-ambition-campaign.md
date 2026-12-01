@@ -88,6 +88,8 @@ I like that this framework forced every creative decision back to a specific aud
 
 ## Professor feedback
 
+![Professor Gary Brown's April 23, 2026 feedback on the Alpenglow campaign](/uploads/Alpenglow_Professor_Feedback.png)
+
 On **April 23, 2026**, my professor, **Gary Brown**, provided feedback on the campaign. He described the work as **“strong strategically and creatively”** and recognized it as a well-integrated campaign developed over the semester.
 
 One of the most meaningful parts of his response was that he said he intended to share the work with an **Alpenglow executive**.

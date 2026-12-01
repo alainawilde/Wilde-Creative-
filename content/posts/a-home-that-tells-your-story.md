@@ -1,7 +1,7 @@
 ---
 title: A home that tells your story
 date: 2026-11-30
-category: DIY & Home
+category: Home & DIY
 excerpt: Why I want to know the people living in a home, not where they shop.
 published: true
 ---

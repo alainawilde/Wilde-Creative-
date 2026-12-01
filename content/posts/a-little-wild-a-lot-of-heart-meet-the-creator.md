@@ -2,7 +2,7 @@
 title: "A Little Wild, a Lot of Heart: Meet the Creator Behind Wilde Creative"
 date: 2026-09-21
 category: Personal Stories
-excerpt: Meet the creator behind Wilde Creative and take a peek at two of the home projects that inspired this space: our under-the-stairs dog room and a rental-property renovation.
+excerpt: "Meet the creator behind Wilde Creative and take a peek at two of the home projects that inspired this space: our under-the-stairs dog room and a rental-property renovation."
 cover:
 video: /uploads/Wilde_Creative_About_Me_With_Voice_Sept_21_2026.mp4
 published: true

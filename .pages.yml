@@ -106,7 +106,7 @@ content:
         type: select
         options:
           values:
-            - 'DIY & Home'
+            - 'Home & DIY'
             - Motherhood
             - Lifestyle
             - Creativity

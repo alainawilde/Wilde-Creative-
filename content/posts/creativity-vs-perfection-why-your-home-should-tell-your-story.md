@@ -1,11 +1,15 @@
 ---
-title: "Creativity vs. Perfection: Why Your Home Should Tell Your Story, Not Someone Else’s"
+title: >-
+  Creativity vs. Perfection: Why Your Home Should Tell Your Story, Not Someone
+  Else’s
 date: 2026-10-25
 category: Home & DIY
-excerpt: Why a home filled with personality, meaningful details, and a few imperfections is more memorable than one that follows every trend.
+excerpt: >-
+  Why a home filled with personality, meaningful details, and a few
+  imperfections is more memorable than one that follows every trend.
+cover: /uploads/Sunlit Kitchen with Peonies and Books.png
 published: true
 ---
-
 *Wilde Creative | Home, Creativity & Everyday Life*
 
 ### When Did Every Home Start Looking the Same?

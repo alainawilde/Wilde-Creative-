@@ -6,7 +6,7 @@ excerpt: >-
   A photo-by-photo DIY walkthrough showing how we went from an open space to a
   finished room—with framing, drywall, paint, trim, and storage.
 cover: /uploads/Olive Curtains in a Warm Styled Room.png
-video: /uploads/Wilde_Creative_How_To_Build_a_Room.mp4
+video: /uploads/Wilde_Creative_How_To_Build_a_Room (2).mp4
 published: true
 ---
 I love looking at a space and imagining what it *could* be. Sometimes that means changing a paint color or figuring out how to use an awkward corner. Other times, it means something a little bigger—like creating an entirely new room.

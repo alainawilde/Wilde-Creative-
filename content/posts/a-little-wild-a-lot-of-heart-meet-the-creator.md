@@ -7,7 +7,7 @@ excerpt: >-
   projects that inspired this space: our under-the-stairs dog room and a
   rental-property renovation.
 cover: /uploads/Sunlit Shrimp Beach Portrait.png
-video: /uploads/Wilde_Creative_About_Me_With_Voice_Sept_21_2026.mp4
+video: /uploads/Wilde_Creative_About_Me_60_Seconds.mp4
 published: true
 ---
 Hi, I'm Alaina, and welcome to Wilde Creative!

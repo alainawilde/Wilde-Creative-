@@ -98,3 +98,8 @@ footer .foot-bottom{background:transparent}
 .marketing-teaser-art i{font-weight:400;color:#c2d0b5}
 @media(max-width:900px){.discipline-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.portfolio-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:700px){.marketing-hero,.portfolio-hero{padding:75px 7%}.marketing-disciplines{padding:75px 6%}.discipline-grid,.portfolio-grid,.marketing-teaser{grid-template-columns:1fr}.discipline{min-height:0}.marketing-teaser{padding:75px 7%;gap:35px}.marketing-teaser-art{min-height:320px}.portfolio-listing,.marketing-featured{padding:65px 7%}.portfolio-card{min-height:340px}.portfolio-note{margin:0 auto 75px}.marketing-end{padding:75px 7%}.marketing-actions{gap:16px}}
+
+/* Responsive inline video for multimedia journal entries */
+.article-video{max-width:920px;margin:36px auto 44px;padding:0 1.5rem}
+.article-video video{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:contain;background:#23362b;border:8px solid #e9e5db;box-shadow:0 18px 50px rgba(33,47,33,.12)}
+@media(max-width:650px){.article-video{padding:0 12px;margin:24px auto 30px}.article-video video{border-width:4px}}

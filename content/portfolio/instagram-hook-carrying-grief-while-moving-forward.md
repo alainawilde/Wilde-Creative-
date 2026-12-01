@@ -3,11 +3,13 @@ title: "Instagram Hook: Carrying Grief While Moving Forward"
 date: 2026-09-12
 type: Academic project
 area: Social content & emotional storytelling
-summary: An emotional Instagram hook built around a real photo of my son and the experience of moving forward while carrying grief, refined with peer feedback to strengthen Wilde Creative's brand connection.
-cover:
+summary: >-
+  An emotional Instagram hook built around a real photo of my son and the
+  experience of moving forward while carrying grief, refined with peer feedback
+  to strengthen Wilde Creative's brand connection.
+cover: /uploads/a_polished_cinematic_social_media_promo_graphic_f.png
 published: true
 ---
-
 ## The challenge
 
 Create a scroll-stopping Instagram hook that connects emotionally with the audience for Wilde Creative while clearly communicating who is sharing the message.

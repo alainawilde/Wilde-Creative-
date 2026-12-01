@@ -1,12 +1,14 @@
 ---
 title: "Why Some Advertisements Stay With Us: My Connection to YETI"
-date: 2026-12-01
+date: 2026-09-28
 category: Digital Marketing
-excerpt: A personal YETI advertising concept inspired by the products our family actually uses—and an analysis of emotional branding, episodic memory, and consumer learning.
-cover:
+excerpt: >-
+  A personal YETI advertising concept inspired by the products our family
+  actually uses—and an analysis of emotional branding, episodic memory, and
+  consumer learning.
+cover: /uploads/Our Family Runs on YETI Gear.png
 published: true
 ---
-
 *An original student advertising concept inspired by my family's YETI collection. Not an official YETI advertisement or partnership.*
 
 ## Our Family Runs on YETI

@@ -137,13 +137,13 @@ content:
         label: Topics description
         type: text
       - name: diyImage
-        label: DIY and Home photo
+        label: Home & DIY category image
         type: image
       - name: motherhoodImage
-        label: Motherhood photo
+        label: Life & Stories category image
         type: image
       - name: storiesImage
-        label: Stories photo
+        label: Creativity category image
         type: image
       - name: closingTitle
         label: Closing headline

@@ -1,7 +1,7 @@
 ---
 title: The beauty of beginning again
 date: 2026-11-20
-category: Personal Stories
+category: Life & Stories
 excerpt: There is something beautiful about allowing life to be a work in progress.
 published: false
 ---

@@ -2,12 +2,14 @@
 title: "A Little Wild, a Lot of Heart: Meet the Creator Behind Wilde Creative"
 date: 2026-09-21
 category: Personal Stories
-excerpt: "Meet the creator behind Wilde Creative and take a peek at two of the home projects that inspired this space: our under-the-stairs dog room and a rental-property renovation."
-cover:
+excerpt: >-
+  Meet the creator behind Wilde Creative and take a peek at two of the home
+  projects that inspired this space: our under-the-stairs dog room and a
+  rental-property renovation.
+cover: /uploads/Sunlit Shrimp Beach Portrait.png
 video: /uploads/Wilde_Creative_About_Me_With_Voice_Sept_21_2026.mp4
 published: true
 ---
-
 Hi, I'm Alaina, and welcome to Wilde Creative!
 
 I'm a mom of six, a digital marketing student, and someone who loves taking an idea and figuring out how to make it real. Sometimes that means picking up my Milwaukee tools and tackling a renovation. Other times, it means creating something on my computer or sharing a story about life that didn't go quite as planned.

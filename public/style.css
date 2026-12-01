@@ -24,3 +24,20 @@ footer .logo-image .logo-fallback{color:#253629}
 .hero-banner img{width:100%;height:auto;max-height:none;object-fit:contain;display:block}
 .hero-banner>a:focus-visible{outline:3px solid var(--accent);outline-offset:-4px}
 @media(max-width:700px){.hero-banner{overflow:hidden}.hero-banner img{width:100%;height:auto}}
+
+/* Stay Connected: original olive-and-hydrangea artwork */
+.closing.closing-banner{position:relative;display:block;max-width:1600px;width:100%;margin:0 auto;padding:0;aspect-ratio:2048/682;background:#414b24;overflow:hidden;text-align:left}
+.closing-banner .closing-art{position:absolute;inset:0;background-image:url("/uploads/Let%E2%80%99s%20Stay%20Connected%20Banner.png");background-size:100% 100%;background-position:center;background-repeat:no-repeat}
+.closing-banner .closing-action{position:absolute;left:76%;top:57%;transform:translate(-50%,-50%);width:24%;display:flex;justify-content:center;align-items:center}
+.closing-banner .closing-action .button{margin:0;min-width:160px;gap:12px;justify-content:center;background:#f5f0e5;color:#404b25;border:1px solid #f5f0e5;font-size:clamp(10px,1vw,14px);padding:13px 18px;white-space:nowrap}
+.closing-banner .closing-action .button:hover{background:#dfe7d2;color:#253219}
+.closing-banner .closing-mobile-copy{display:none}
+@media(max-width:700px){
+.closing.closing-banner{aspect-ratio:auto;min-height:360px;padding:68px 8% 65px;text-align:center;display:flex;flex-direction:column;justify-content:center;align-items:center;background:#414b24}
+.closing-banner .closing-art{display:none}
+.closing-banner .closing-mobile-copy{display:block;position:relative;color:#f8f3e7;max-width:400px}
+.closing-banner .closing-mobile-copy h2{color:#f8f3e7;font:italic 400 clamp(37px,8vw,50px)/1.25 var(--serif);margin:0 0 18px}
+.closing-banner .closing-mobile-copy p{color:#f8f3e7;font:17px/1.6 var(--serif);margin:0 0 28px}
+.closing-banner .closing-action{position:relative;left:auto;top:auto;transform:none;width:auto}
+.closing-banner .closing-action .button{font-size:13px}
+}

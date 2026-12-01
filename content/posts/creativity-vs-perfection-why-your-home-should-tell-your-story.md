@@ -1,7 +1,7 @@
 ---
 title: "Creativity vs. Perfection: Why Your Home Should Tell Your Story, Not Someone Else’s"
 date: 2026-10-25
-category: DIY & Home
+category: Home & DIY
 excerpt: Why a home filled with personality, meaningful details, and a few imperfections is more memorable than one that follows every trend.
 published: true
 ---

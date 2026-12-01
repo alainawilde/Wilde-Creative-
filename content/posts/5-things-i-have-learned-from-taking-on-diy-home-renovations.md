@@ -1,7 +1,7 @@
 ---
 title: 5 Things I Have Learned From Taking On DIY Home Renovations
 date: 2026-09-28
-category: DIY & Home
+category: Home & DIY
 excerpt: Five practical lessons I’ve learned while turning overlooked spaces into useful, beautiful, personal parts of our home.
 published: true
 ---

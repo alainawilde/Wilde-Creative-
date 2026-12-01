@@ -4,7 +4,7 @@ date: 2026-04-23
 type: Academic project
 area: Integrated marketing strategy & campaign development
 summary: "An expedition-marketing campaign positioning expert guidance, good judgment, and progression as the true value of an Alpenglow experience."
-cover:
+cover: /uploads/Alpenglow_Campaign_Cover.png
 published: true
 ---
 

@@ -1,8 +1,7 @@
 ---
 title: Learning to Find Joy in a Life I Didn't Plan
 date: 2026-11-04
-category: Personal Stories
-topics: Motherhood
+category: Life & Stories
 excerpt: >-
   After separation, the loss of my children's dad, and another heartbreaking
   goodbye, I learned that grief and joy can exist together—and that a family can

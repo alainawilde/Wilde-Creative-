@@ -2,11 +2,13 @@
 title: Learning to Find Joy in a Life I Didn't Plan
 date: 2026-11-04
 category: Personal Stories
-excerpt: After separation, the loss of my children's dad, and another heartbreaking goodbye, I learned that grief and joy can exist together—and that a family can grow in ways I never imagined.
-cover:
+excerpt: >-
+  After separation, the loss of my children's dad, and another heartbreaking
+  goodbye, I learned that grief and joy can exist together—and that a family can
+  grow in ways I never imagined.
+cover: /uploads/Golden Coastal Couple at Sunset.png
 published: true
 ---
-
 If you had asked me a few years ago what I thought my life would look like today, I can promise you this wouldn't have been my answer.
 
 I never pictured going through a separation, spending a year and a half in the process of divorce, and then losing my children's father before that process was finished. I certainly never imagined losing my niece just nine months later.

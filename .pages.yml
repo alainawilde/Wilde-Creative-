@@ -2,6 +2,46 @@ media:
   input: public/uploads
   output: /uploads
 content:
+  - name: portfolio
+    label: Marketing portfolio
+    type: collection
+    path: content/portfolio
+    filename: '{primary}.md'
+    view:
+      fields: [title, type, area, date, published]
+      default: { sort: date, order: desc }
+    fields:
+      - name: title
+        label: Project title
+        type: string
+        required: true
+      - name: date
+        label: Project date
+        type: date
+      - name: type
+        label: Project type
+        type: select
+        options:
+          values:
+            - Academic project
+            - Personal project
+            - Client project
+      - name: area
+        label: Skills / focus
+        type: string
+      - name: summary
+        label: Short project summary
+        type: text
+      - name: cover
+        label: Project image
+        type: image
+      - name: published
+        label: Published
+        type: boolean
+        default: true
+      - name: body
+        label: Case study
+        type: rich-text
   - name: faqs
     label: Frequently Asked Questions
     type: collection
@@ -111,6 +151,7 @@ content:
             - Lifestyle
             - Creativity
             - Personal Stories
+            - Digital Marketing
       - name: excerpt
         label: Short summary
         type: text

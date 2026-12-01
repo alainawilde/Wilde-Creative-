@@ -57,3 +57,44 @@ footer{
 }
 footer .foot-top,
 footer .foot-bottom{background:transparent}
+
+/* Wilde Creative — dedicated Creative Strategy & Marketing and portfolio pages */
+.marketing-hero,.portfolio-hero{max-width:1150px;margin:auto;padding:105px 7% 112px;text-align:center}
+.marketing-hero h1,.portfolio-hero h1{font:400 clamp(48px,6.2vw,86px)/1.17 var(--serif);letter-spacing:-.055em;margin:24px auto;max-width:1000px}
+.marketing-hero h1 em,.portfolio-hero h1 em{font-weight:400;color:var(--accent)}
+.marketing-hero>p:not(.eyebrow),.portfolio-hero>p:not(.eyebrow){color:var(--muted);font-size:16px;line-height:1.9;max-width:730px;margin:0 auto}
+.marketing-actions{display:flex;align-items:center;justify-content:center;gap:28px;flex-wrap:wrap;margin-top:29px}
+.marketing-actions .text-link{margin-top:22px}
+.marketing-disciplines{background:var(--sage);padding:100px 6% 115px}
+.discipline-grid{max-width:1280px;margin:auto;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+.discipline{padding:32px 23px;background:#f8f6ef;border:1px solid #dce1d6;min-height:235px}
+.discipline>span{font-size:10px;letter-spacing:.15em;color:var(--accent);font-weight:700}
+.discipline strong{font:400 27px/1.2 var(--serif);display:block;margin:25px 0 15px}
+.discipline p{font-size:13px;color:var(--muted);margin:0}
+.marketing-featured,.portfolio-listing{max-width:1360px;margin:0 auto;padding:98px 6% 120px}
+.portfolio-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.portfolio-card{display:flex;flex-direction:column;background:#f1f1e9;border:1px solid #e1e3d7;padding:26px;min-height:410px;transition:transform .2s,box-shadow .2s}
+.portfolio-card:hover{transform:translateY(-4px);box-shadow:0 15px 25px rgba(34,51,37,.07)}
+.portfolio-card-top{display:flex;justify-content:space-between;align-items:center}
+.portfolio-arrow{font-size:22px;color:var(--accent)}
+.portfolio-card-mark{font:65px var(--serif);color:#bac9b6;line-height:1;padding:22px 0}
+.portfolio-card-area{font-size:10px;text-transform:uppercase;letter-spacing:.14em;color:var(--accent);font-weight:700;margin:0}
+.portfolio-card h3{font:400 27px/1.3 var(--serif);margin:12px 0}
+.portfolio-card>p:not(.portfolio-card-area){color:var(--muted);font-size:13px;line-height:1.8;margin:0 0 20px}
+.portfolio-card .text-link{margin-top:auto;align-self:flex-start}
+.marketing-end{padding:105px 7% 115px;background:#e4e9db;text-align:center}
+.marketing-end h2{max-width:850px;margin:18px auto}
+.marketing-end>p:not(.eyebrow){max-width:630px;margin:0 auto;color:var(--muted)}
+.portfolio-hero{padding-bottom:70px}
+.portfolio-listing{padding-top:0;padding-bottom:85px}
+.portfolio-note{max-width:850px;margin:-25px auto 100px;padding:0 6%;font-size:12px;color:var(--muted);text-align:center}
+.portfolio-article-footer{margin:50px 0}
+.marketing-teaser{max-width:1400px;margin:0 auto;padding:105px 6%;display:grid;grid-template-columns:1fr 1fr;gap:7%;align-items:center}
+.marketing-teaser-copy>p:not(.eyebrow){color:var(--muted);max-width:560px}
+.marketing-teaser .marketing-actions{justify-content:flex-start}
+.marketing-teaser-art{min-height:385px;background:#34432f;color:#f2f0e5;padding:34px 35px;display:flex;flex-direction:column;justify-content:space-between}
+.marketing-teaser-art span{font-size:10px;letter-spacing:.17em}
+.marketing-teaser-art strong{font:400 clamp(42px,4.5vw,72px)/1.14 var(--serif);letter-spacing:-.05em}
+.marketing-teaser-art i{font-weight:400;color:#c2d0b5}
+@media(max-width:900px){.discipline-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.portfolio-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:700px){.marketing-hero,.portfolio-hero{padding:75px 7%}.marketing-disciplines{padding:75px 6%}.discipline-grid,.portfolio-grid,.marketing-teaser{grid-template-columns:1fr}.discipline{min-height:0}.marketing-teaser{padding:75px 7%;gap:35px}.marketing-teaser-art{min-height:320px}.portfolio-listing,.marketing-featured{padding:65px 7%}.portfolio-card{min-height:340px}.portfolio-note{margin:0 auto 75px}.marketing-end{padding:75px 7%}.marketing-actions{gap:16px}}

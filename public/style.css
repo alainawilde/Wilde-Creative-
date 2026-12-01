@@ -41,3 +41,19 @@ footer .logo-image .logo-fallback{color:#253629}
 .closing-banner .closing-action{position:relative;left:auto;top:auto;transform:none;width:auto}
 .closing-banner .closing-action .button{font-size:13px}
 }
+
+/* Smooth transition between the olive Stay Connected artwork and the site footer */
+.closing.closing-banner{margin-bottom:0}
+.closing.closing-banner+footer{margin-top:0}
+footer{
+  position:relative;
+  margin-top:0;
+  background:linear-gradient(180deg,
+    #414b24 0%,
+    #3c472b 20%,
+    #303e2f 50%,
+    #2a382d 100%
+  );
+}
+footer .foot-top,
+footer .foot-bottom{background:transparent}

@@ -106,3 +106,7 @@ footer .foot-bottom{background:transparent}
 
 /* Show entire portfolio advertising artwork, including headline and edges, without cropping. */
 .portfolio-article .cover{display:block;width:100%;height:auto;max-height:none;object-fit:contain;object-position:center;margin:55px auto 0}
+
+/* Display project artwork on portfolio cards without cutting off text in social graphics. */
+.portfolio-card-image{width:100%;aspect-ratio:4/3;margin:20px 0 24px;display:flex;align-items:center;justify-content:center;background:#e6e8df;overflow:hidden}
+.portfolio-card-image img{display:block;width:100%;height:100%;object-fit:contain;object-position:center}

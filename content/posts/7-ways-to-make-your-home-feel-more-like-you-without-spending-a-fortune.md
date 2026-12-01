@@ -2,11 +2,13 @@
 title: 7 Ways to Make Your Home Feel More Like You Without Spending a Fortune
 date: 2026-10-06
 category: Home & DIY
-excerpt: Seven budget-friendly ways to create a home with personality, including the vintage glassware from my grandma and books from my great-grandma that make our spaces meaningful.
-cover:
+excerpt: >-
+  Seven budget-friendly ways to create a home with personality, including the
+  vintage glassware from my grandma and books from my great-grandma that make
+  our spaces meaningful.
+cover: /uploads/Vintage Glassware and Classic Books Vignette.png
 published: true
 ---
-
 I've always believed that when you walk into someone's home, you should learn something about them, not just where they shop.
 
 I love a beautiful home as much as anyone, but I don't think beautiful has to mean expensive, perfectly coordinated, or straight out of a furniture catalog. Some of my favorite spaces are the ones that have personality. The ones that make you curious about the people who live there.

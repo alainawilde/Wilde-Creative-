@@ -179,6 +179,9 @@ content:
             - Creativity
             - Personal Stories
             - Digital Marketing
+      - name: topics
+        label: Also show under (optional, e.g. Motherhood)
+        type: string
       - name: excerpt
         label: Short summary
         type: text

@@ -3,7 +3,7 @@ title: The beauty of beginning again
 date: 2026-11-20
 category: Personal Stories
 excerpt: There is something beautiful about allowing life to be a work in progress.
-published: true
+published: false
 ---
 
 Life rarely follows the plan we pictured. Sometimes the best thing we can do is give ourselves permission to begin again.

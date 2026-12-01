@@ -38,7 +38,7 @@ That shaped the tone of the entire campaign: serious, confident, grounded, and f
 
 The campaign mantra captured the positioning:
 
-> Not every goal has a summit. But every ambition needs a guide.
+**Campaign mantra: “Not every goal has a summit. But every ambition needs a guide.”**
 
 We used dramatic mountain imagery, expedition equipment, and climbers navigating challenging environments to create a visual identity that felt aspirational without losing the practical importance of preparation.
 
@@ -54,11 +54,9 @@ One of the things that made this project more than an advertising idea was the i
 
 Our proposed media allocation was:
 
-| Media type | Proposed allocation |
-| --- | ---: |
-| Paid | 70% |
-| Owned | 21% |
-| Earned | 9% |
+- **Paid media: 70%** of the proposed budget
+- **Owned media: 21%** of the proposed budget
+- **Earned media: 9%** of the proposed budget
 
 **Paid channels** included YouTube, Instagram and Facebook, Google search, and retargeting. **Owned channels** included the website, email marketing, YouTube content, and educational blog posts or guides. **Earned channels** included influencer partnerships, press coverage, and outdoor or adventure publications.
 

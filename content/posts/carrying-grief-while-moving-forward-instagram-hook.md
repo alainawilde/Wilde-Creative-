@@ -1,7 +1,7 @@
 ---
 title: "Carrying Grief While Moving Forward: The Story Behind My Instagram Hook"
 date: 2026-09-12
-category: Personal Stories
+category: Digital Marketing
 excerpt: The meaning behind a photograph of my son riding toward the sunset, and how feedback helped me make my emotional Instagram hook stronger and more connected to Wilde Creative.
 cover:
 published: true

@@ -1,25 +1,34 @@
 ---
-title: "Instagram Hook: “Tired ≠ Lazy”"
+title: "Instagram Hook: Carrying Grief While Moving Forward"
 date: 2026-09-12
 type: Academic project
-area: Social content & audience strategy
-summary: A scroll-stopping Instagram hook designed around the pressures student-athletes face.
-cover: 
+area: Social content & emotional storytelling
+summary: An emotional Instagram hook built around a real photo of my son and the experience of moving forward while carrying grief, refined with peer feedback to strengthen Wilde Creative's brand connection.
+cover:
+link: /blog/carrying-grief-while-moving-forward-instagram-hook/
 published: true
 ---
 
 ## The challenge
 
-Create an attention-grabbing social graphic that appeals to student-athletes and gives them a reason to keep reading.
+Create a scroll-stopping Instagram hook that connects emotionally with the audience for Wilde Creative while clearly communicating who is sharing the message.
 
 ## My approach
 
-I used the hook “Tired ≠ Lazy” alongside “3 recovery habits you’re probably skipping.” The concept pairs an emotional acknowledgment with curiosity. I used AI to explore the initial image and layout, then refined the visual formatting in Canva.
+I started with a real photograph of my son riding his bike toward the sunset. After losing his dad, this image means more to me than an ordinary evening ride: it represents continuing forward while carrying grief. I used AI to brainstorm the words and help with the layout, then refined the visual around the hook **“Carrying Grief While Moving Forward.”**
+
+## What I changed after feedback
+
+A classmate liked the symbolism and the emotional connection but recommended making the blog name more obvious and using more eye-catching typography and color. I revised the design to include **Wilde Creative** prominently, clarify what my blog shares, and make the cream and gold lettering stand out against the sunset.
 
 ## What I learned
 
-A strong hook is not just a catchy line; it reflects what a specific audience is feeling and gives them a reason to engage.
+A powerful emotional image can make someone stop scrolling, but the message also needs to connect back to the creator or brand. The strongest version of my hook preserves the meaning of the real photograph while giving readers a clear reason to explore Wilde Creative.
+
+## See the full story
+
+[Read the updated Instagram hook and reflection](/blog/carrying-grief-while-moving-forward-instagram-hook/)
 
 ## Skills & tools
 
-ChatGPT image generation, Canva, social media copywriting
+Emotional storytelling, social media creative direction, AI-assisted image design, feedback-based iteration, branding

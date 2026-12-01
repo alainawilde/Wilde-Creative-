@@ -2,10 +2,12 @@
 title: Permission to Make It Your Own
 date: 2026-11-10
 category: Creativity
-excerpt: From neutral rooms to bold green walls and vintage family heirlooms, learning to trust my own style has been about more than decorating.
+excerpt: >-
+  From neutral rooms to bold green walls and vintage family heirlooms, learning
+  to trust my own style has been about more than decorating.
+cover: /uploads/Eclectic Emerald Gallery Bathroom.png
 published: true
 ---
-
 There was a time when almost everything in my home was black, white, or some shade of neutral.
 
 And don't get me wrong, I think neutral homes can be beautiful. But looking back, I realize that a lot of my decorating choices weren't necessarily things I loved. They were things that fit someone else's preferences.

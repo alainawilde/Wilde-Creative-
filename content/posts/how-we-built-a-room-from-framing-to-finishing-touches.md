@@ -2,12 +2,13 @@
 title: "How We Built a Room: From Framing to the Finishing Touches"
 date: 2026-12-01
 category: Home & DIY
-excerpt: A photo-by-photo DIY walkthrough showing how we went from an open space to a finished room—with framing, drywall, paint, trim, and storage.
-cover:
+excerpt: >-
+  A photo-by-photo DIY walkthrough showing how we went from an open space to a
+  finished room—with framing, drywall, paint, trim, and storage.
+cover: /uploads/Olive Curtains in a Warm Styled Room.png
 video: /uploads/Wilde_Creative_How_To_Build_a_Room.mp4
 published: true
 ---
-
 I love looking at a space and imagining what it *could* be. Sometimes that means changing a paint color or figuring out how to use an awkward corner. Other times, it means something a little bigger—like creating an entirely new room.
 
 This project started as an open area with angled ceilings. We wanted to make better use of the space, so we built a new partition, enclosed the room, and finished it with white walls, bold black trim, and storage that made the new space more functional.

@@ -1,8 +1,7 @@
 ---
 title: Starting Over Doesn't Mean Starting From Nothing
 date: 2026-10-30
-category: Personal Stories
-topics: Motherhood
+category: Life & Stories
 excerpt: >-
   Returning to college after more than ten years taught me that starting a new
   chapter doesn't mean leaving everything I've learned behind.

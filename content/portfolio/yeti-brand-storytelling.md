@@ -22,7 +22,7 @@ My idea for this advertisement started with something simple: a photo of the YET
 
 ## Why Some Advertisements Stay With Us
 
-Some advertisements catch our attention for a few seconds, while others create a connection that stays with us. I think the difference often comes down to whether an advertisement makes us feel something and whether we can connect it to our own experiences.
+Some advertisements catch our attention, while others create a connection that stays with us. I think the difference often comes down to whether an advertisement makes us feel something and whether we can connect it to our own experiences.
 
 For me, YETI is a perfect example.
 

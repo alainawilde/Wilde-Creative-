@@ -5,7 +5,47 @@ fs.rmSync(dest,{recursive:true,force:true});fs.mkdirSync(dest,{recursive:true});
 function copy(src,dst){if(!fs.existsSync(src))return;fs.mkdirSync(dst,{recursive:true});for(const e of fs.readdirSync(src,{withFileTypes:true})){let a=path.join(src,e.name),b=path.join(dst,e.name);if(e.isDirectory())copy(a,b);else fs.copyFileSync(a,b)}}
 copy("public",dest);
 const esc=v=>String(v??"").replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;");
-function parse(t){let m=t.match(/^---\s*\n([\s\S]*?)\n---\s*\n?/),meta={};if(m)for(const s of m[1].split("\n")){let i=s.indexOf(":");if(i>0)meta[s.slice(0,i).trim()]=s.slice(i+1).trim().replace(/^["']|["']$/g,"")}return{...meta,body:t.slice(m?.[0].length||0)}}
+function parse(t){
+  const match=t.match(/^---[ \t]*\r?\n([\s\S]*?)\r?\n---[ \t]*(?:\r?\n|$)/);
+  if(!match)return{body:t};
+  const meta={};
+  const lines=match[1].split(/\r?\n/);
+  function scalar(raw){
+    let v=raw.trim();
+    if((v.startsWith('"')&&v.endsWith('"'))||(v.startsWith("'")&&v.endsWith("'"))){
+      const q=v[0];v=v.slice(1,-1);
+      if(q==="'")v=v.replace(/''/g,"'");
+      else{try{return JSON.parse('"'+v+'"')}catch{}}
+    }
+    return v;
+  }
+  for(let i=0;i<lines.length;i++){
+    const line=lines[i];
+    const m=line.match(/^([A-Za-z0-9_-]+):(?:\s*(.*))?$/);
+    if(!m)continue;
+    const key=m[1],value=(m[2]||"").trim();
+    if(/^[>|][+-]?(?:\d+)?$/.test(value)){
+      const block=[];
+      while(i+1<lines.length&&(lines[i+1].trim()===""||/^[ \t]/.test(lines[i+1]))){
+        block.push(lines[++i]);
+      }
+      const filled=block.filter(v=>v.trim());
+      const indent=filled.length?Math.min(...filled.map(v=>v.match(/^\s*/)[0].length)):0;
+      const normalized=block.map(v=>v.slice(indent));
+      if(value[0]===">"){
+        const paragraphs=[];
+        let current=[];
+        for(const row of normalized){
+          if(row.trim()===""){if(current.length){paragraphs.push(current.join(" "));current=[]}}
+          else current.push(row.trim());
+        }
+        if(current.length)paragraphs.push(current.join(" "));
+        meta[key]=paragraphs.join("\n\n");
+      }else meta[key]=normalized.join("\n").trimEnd();
+    }else meta[key]=scalar(value);
+  }
+  return{...meta,body:t.slice(match[0].length)};
+}
 function md(s){let out="",p=[],list=[];const inline=t=>esc(t).replace(/!\[([^\]]*)\]\((https?:\/\/[^ )]+|\/uploads\/[^ )]+)\)/g,(_,alt,url)=>'<img src="'+url+'" alt="'+alt+'" loading="lazy">').replace(/\[([^\]]+)\]\((https?:\/\/[^ )]+|\/[^ )]+)\)/g,(_,label,url)=>'<a href="'+url+'">'+label+'</a>').replace(/\*\*([^*]+)\*\*/g,"<strong>$1</strong>").replace(/\*([^*]+)\*/g,"<em>$1</em>");const flush=()=>{if(p.length){out+="<p>"+inline(p.join(" "))+"</p>";p=[]}if(list.length){out+="<ul>"+list.map(v=>"<li>"+inline(v)+"</li>").join("")+"</ul>";list=[]}};for(const line of s.split(/\r?\n/)){let t=line.trim();if(!t){flush();continue}if(/^#{1,4} /.test(t)){flush();let n=t.match(/^#+/)[0].length;out+="<h"+n+">"+inline(t.slice(n+1))+"</h"+n+">"}else if(/^[-*] /.test(t)){if(p.length)flush();list.push(t.slice(2))}else{if(list.length)flush();p.push(t)}}flush();return out}
 const posts=fs.readdirSync("content/posts").filter(f=>f.endsWith(".md")).map(f=>({...parse(fs.readFileSync("content/posts/"+f,"utf8")),slug:f.slice(0,-3)})).filter(p=>p.title&&p.published!=="false").sort((a,b)=>(b.date||"").localeCompare(a.date||""));
 const pic={hero:"https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1500&q=85",home:"https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=1100&q=85",story:"https://images.unsplash.com/photo-1497366811353-6870744d04b2?auto=format&fit=crop&w=1100&q=85",create:"https://images.unsplash.com/photo-1452860606245-08befc0ff44b?auto=format&fit=crop&w=1100&q=85"};

@@ -103,3 +103,6 @@ footer .foot-bottom{background:transparent}
 .article-video{max-width:920px;margin:36px auto 44px;padding:0 1.5rem}
 .article-video video{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:contain;background:#23362b;border:8px solid #e9e5db;box-shadow:0 18px 50px rgba(33,47,33,.12)}
 @media(max-width:650px){.article-video{padding:0 12px;margin:24px auto 30px}.article-video video{border-width:4px}}
+
+/* Show entire portfolio advertising artwork, including headline and edges, without cropping. */
+.portfolio-article .cover{display:block;width:100%;height:auto;max-height:none;object-fit:contain;object-position:center;margin:55px auto 0}

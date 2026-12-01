@@ -100,6 +100,33 @@ content:
       - name: aboutImage
         label: About section photo
         type: image
+      - name: aboutPageEyebrow
+        label: About page eyebrow
+        type: string
+      - name: aboutPageHeadline
+        label: About page headline
+        type: string
+      - name: aboutPageLead
+        label: About page introduction
+        type: text
+      - name: aboutPageSectionEyebrow
+        label: About page section eyebrow
+        type: string
+      - name: aboutPageSectionTitle
+        label: About page section title
+        type: string
+      - name: aboutPageParagraph1
+        label: About page paragraph 1
+        type: text
+      - name: aboutPageParagraph2
+        label: About page paragraph 2
+        type: text
+      - name: aboutPageParagraph3
+        label: About page paragraph 3
+        type: text
+      - name: aboutPageParagraph4
+        label: About page paragraph 4
+        type: text
       - name: quote
         label: Personal quote
         type: text

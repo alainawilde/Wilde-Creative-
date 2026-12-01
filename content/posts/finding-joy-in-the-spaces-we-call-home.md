@@ -1,7 +1,7 @@
 ---
 title: Finding Joy in the Spaces We Call Home
 date: 2026-10-18
-category: Home & DIY
+category: Creativity
 excerpt: >-
   A reflection on Ingrid Fetell Lee’s TED Talk and why creating a joyful home is
   about more than perfect decorating.

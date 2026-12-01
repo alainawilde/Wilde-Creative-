@@ -22,7 +22,7 @@ My idea for this advertisement started with something simple: a photo of the YET
 
 ## Why Some Advertisements Stay With Us
 
-Some advertisements catch our attention, while others create a connection that stays with us. I think the difference often comes down to whether an advertisement makes us feel something and whether we can connect it to our own experiences.
+Some advertisements catch our attention, while others stay with us because they connect to our experiences.
 
 For me, YETI is a perfect example.
 
@@ -34,7 +34,7 @@ What started as one gift became something our entire family uses.
 
 ### Emotional Connections Make Brands Memorable
 
-One thing I've learned while studying digital marketing is that effective advertising doesn't always need to focus on product specifications. Sometimes it's more powerful to show how a product fits into someone's life.
+Advertising doesn't always need to focus on product specifications. Sometimes it's more powerful to show how a product fits into someone's life.
 
 When I think about YETI, I don't immediately think about stainless steel or insulation. I think about camping trips, family adventures, and the routines we've developed over the years.
 
@@ -42,7 +42,7 @@ That's why I wanted my advertisement, **“Our Family Runs on YETI,”** to focu
 
 ### How Consumer Psychology Plays a Role
 
-I can recognize several learning and memory concepts in my relationship with YETI.
+I recognize several learning and memory concepts in my relationship with YETI.
 
 **Episodic memory** plays a role because I associate the products with specific experiences, including trips and family activities.
 

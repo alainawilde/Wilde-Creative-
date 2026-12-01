@@ -2,10 +2,12 @@
 title: Starting Over Doesn't Mean Starting From Nothing
 date: 2026-10-30
 category: Personal Stories
-excerpt: Returning to college after more than ten years taught me that starting a new chapter doesn't mean leaving everything I've learned behind.
+excerpt: >-
+  Returning to college after more than ten years taught me that starting a new
+  chapter doesn't mean leaving everything I've learned behind.
+cover: /uploads/Cozy Next Chapter Workspace.png
 published: true
 ---
-
 *Wilde Creative | Life, Motherhood & Finding Your Way*
 
 There's something a little intimidating about walking into a college classroom when you're old enough to be the mom of some of the students sitting next to you.

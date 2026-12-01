@@ -5,7 +5,7 @@ category: Home & DIY
 excerpt: >-
   A reflection on Ingrid Fetell Lee’s TED Talk and why creating a joyful home is
   about more than perfect decorating.
-cover: /uploads/Vintage Portrait Bathroom Reflection.png
+cover: /uploads/Cozy Navy Plaid Dog Room.png
 published: true
 ---
 I've always believed that a home should tell a story about the people who live there. When I walk into someone's house, I want to learn something about them, not just where they shop. I love seeing family pictures, meaningful decorations, and little details that make a space unique. That's why I was drawn to Ingrid Fetell Lee's TED Talk, *Where Joy Hides and How to Find It*.

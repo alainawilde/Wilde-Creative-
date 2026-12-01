@@ -2,10 +2,12 @@
 title: 5 Things I Have Learned From Taking On DIY Home Renovations
 date: 2026-09-28
 category: Home & DIY
-excerpt: Five practical lessons I’ve learned while turning overlooked spaces into useful, beautiful, personal parts of our home.
+excerpt: >-
+  Five practical lessons I’ve learned while turning overlooked spaces into
+  useful, beautiful, personal parts of our home.
+cover: /uploads/Warm Sunlit Green-Tiled Bathroom.png
 published: true
 ---
-
 Home renovation shows make transforming a room look fast and effortless. My experience with DIY projects has been much less polished. Plans change, mistakes happen, and projects usually take longer than expected. Even so, I love watching an overlooked space become useful, beautiful, and personal. Here are five lessons I have learned while taking on DIY home renovations.
 
 #### 1. Begin With Function
